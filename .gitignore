@@ -1,0 +1,16 @@
+# macOS Finder metadata
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows metadata
+Thumbs.db
+ehthumbs.db
+
+# Editor/IDE temp files
+.idea/
+.vscode/
+*.swp
+*.swo
