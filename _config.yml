@@ -1,0 +1,9 @@
+# Jekyll config for the GitHub Pages site.
+# Site is hosted under the GitHub organization "5-Roads-LLC" in a repo
+# named "5-Roads-LLC.github.io" (the special org-site repo name, which
+# serves at the org root URL with no subpath).
+title: Gita Daily
+description: A daily companion to the Bhagavad Gītā.
+theme: jekyll-theme-cayman
+baseurl: ""
+url: "https://5-roads-llc.github.io"
